@@ -1,0 +1,32 @@
+-Q theories IS4
+-arg -w -arg -notation-overridden,-deprecated-library-file-since-mathcomp-2.5.0,-ambiguous-paths,-deprecated-since-mathcomp-2.5.0,-deprecated-library-file
+theories/Syntax.v
+theories/Semantics.v
+theories/Calculus.v
+theories/LabIS4.v
+theories/SeqLayers.v
+theories/Layers.v
+theories/Loops.v
+theories/Premises.v
+theories/Kruskal.v
+theories/Finite.v
+theories/Unfold.v
+theories/Sound.v
+theories/Countermodel.v
+theories/Algorithm.v
+theories/Decidability.v
+theories/IK4.v
+theories/K4Layers.v
+theories/K4Loops.v
+theories/K4Premises.v
+theories/K4Kruskal.v
+theories/K4Finite.v
+theories/K4Unfold.v
+theories/K4Sound.v
+theories/K4Countermodel.v
+theories/K4Algorithm.v
+theories/K4Decidability.v
+theories/Examples.v
+theories/Hilbert.v
+theories/Remark89.v
+theories/Assumptions.v
